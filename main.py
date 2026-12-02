@@ -7,3 +7,11 @@ def format_memory(num_bytes):
     
     kb = num_bytes / 1024
     return f"{kb:.2f} KB"
+
+def array_profile(arr):
+    print("Shape     :", arr.shape)
+    print("Dimensions:", arr.ndim)
+    print("Total size:", arr.size, "elements")
+    print("dtype     :", arr.dtype)
+    print("Memory    :", format_memory(arr.nbytes))
+    print("-" * 35)
