@@ -21,3 +21,18 @@ arr_2d = np.arange(12).reshape(3, 4)
 arr_3d = np.ones((2, 3, 4))                   
 arr_4d = np.zeros((2, 2, 3, 3), dtype="int32")
 arr_5d = np.ones((2, 2, 2, 2, 2))             
+
+print("--- 1D Array ---")
+array_profile(arr_1d)
+
+print("--- 2D Array ---")
+array_profile(arr_2d)
+
+print("--- 3D Array ---")
+array_profile(arr_3d)
+
+print("--- 4D int32 Array ---")
+array_profile(arr_4d)
+
+print("--- 5D Array ---")
+array_profile(arr_5d)
