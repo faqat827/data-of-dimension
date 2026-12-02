@@ -15,3 +15,9 @@ def array_profile(arr):
     print("dtype     :", arr.dtype)
     print("Memory    :", format_memory(arr.nbytes))
     print("-" * 35)
+    
+arr_1d = np.arange(10)                        
+arr_2d = np.arange(12).reshape(3, 4)          
+arr_3d = np.ones((2, 3, 4))                   
+arr_4d = np.zeros((2, 2, 3, 3), dtype="int32")
+arr_5d = np.ones((2, 2, 2, 2, 2))             
